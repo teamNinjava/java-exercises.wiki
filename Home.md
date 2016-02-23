@@ -1,11 +1,45 @@
 Welcome to the java-exercises wiki!
 
-Exercise 1:
+**Exercise 1**:(Hello World)
 Write a program HelloWorld.java that prints "Hello, World" once.
 
-Exercise 2:
+**Exercise 2**:(Variables)
 Create a class called Variables
 Insert a main() method.
 Inside the main() method insert two variables of type int. Call the variables num1 and num2. Set an initial value on both variables.
 Create a third int variable, call it result and set its value equal to the sum of num1 and num2.
 Print the value of result to the console output using System.out.println()
+
+**Exercise 3**:(Operations and type cast)
+
+Exercise 4:Conditions (if-else)
+
+Exercise 5:Conditions (switch)
+
+Exercise 6: loops (for loop)
+
+Exercise 7: while loops / do-while loops
+
+Exercise 8: Class
+
+Exercise : Arrays
+
+Exercise : Inheritance
+
+Exercise 9: Encapsulation (Abstract classes/ Accessor methods & getters)
+
+Exercise 10: Static variables
+
+Exercise 11: Polymorphism/Interface  
+
+Exercise 12: Exceptions
+
+Exercise : File handling
+
+Exercise : collections (Array list)
+Exercise : collections (Linked list)
+Exercise : collections (Maps)
+
+
+
+
