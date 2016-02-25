@@ -10,7 +10,7 @@ Inside the main() method insert two variables of type int. Call the variables nu
 Create a third int variable, call it result and set its value equal to the sum of num1 and num2.
 Print the value of result to the console output using System.out.println()
 
-**Exercise 3**: Operations 
+**Exercise 3**: (Operations) 
 Write a program that reads a four-digit integer from a user input, such as 1998, and then displays it, one digit per line, like so:
 1
 9
