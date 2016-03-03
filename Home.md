@@ -19,7 +19,13 @@ Write a program that reads a four-digit integer from a user input, such as 1998,
 Your prompt should tell the user to enter a four digit integer. You can then assume that the user follows directions.
 Hint: Use the division and remainder operators.
 
-Exercise 4:Conditions (if-else)
+**Exercise 4**:Conditions (if-else)
+Assign a grade based on the value of a test score: 
+* A for a score of 90% or above,
+* B for a score of 80% or above,
+* C for a score of 70% or above,
+* D for a score of 60% or above,
+* F for everything else.
 
 Exercise 5:Conditions (switch)
 
