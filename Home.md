@@ -26,6 +26,7 @@ Assign a grade based on the value of a test score:
 * C for a score of 70% or above,
 * D for a score of 60% or above,
 * F for everything else.
+For a bit of fun you can TDD this! 
 
 Exercise 5:Conditions (switch)
 
@@ -52,7 +53,6 @@ Exercise : File handling
 Exercise : collections (Array list)
 Exercise : collections (Linked list)
 Exercise : collections (Maps)
-
 
 
 
