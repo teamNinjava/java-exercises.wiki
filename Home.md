@@ -28,7 +28,9 @@ Assign a grade based on the value of a test score:
 * F for everything else.
 For a bit of fun you can TDD this! 
 
-Exercise 5:Conditions (switch)
+**Exercise 5**:Conditions (switch)
+Write a code that declares an int named month whose value represents a month. The code displays the name of the month, based on the value of month, using the switch statement.
+For example when month is 1 the your method should print January.
 
 Exercise 6: loops (for loop)
 
