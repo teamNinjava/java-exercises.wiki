@@ -33,10 +33,10 @@ Write a code that declares an int named month whose value represents a month. Th
 For example when month is 1 then your method should print January.
 
 To add some fun you can do a TDD and also try to do it by using some Eclipse short cuts such as
-1) Ctrl + 1 for quick fix
-2) Ctrl + D to delete a line
-3) Ctrl + Shift +F for Autoformatting.
-4) Ctrl + F11 to run your tests.
+1) Ctrl + 1 for quick fix       
+2) Ctrl + D to delete a line    
+3) Ctrl + Shift +F for Autoformatting.    
+4) Ctrl + F11 to run your tests.    
 
 Exercise 6: loops (for loop)
 
