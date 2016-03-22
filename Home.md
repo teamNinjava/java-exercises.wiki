@@ -44,6 +44,10 @@ Exercise 7: while loops / do-while loops
 
 Exercise 8: Class
 
+Exercise 9: String
+
+Exercise 10: Enum
+
 Exercise : Arrays
 
 Exercise : Inheritance
