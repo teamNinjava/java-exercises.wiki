@@ -38,7 +38,9 @@ To add some fun you can do a TDD and also try to do it by using some Eclipse sho
 3) Ctrl + Shift +F for Autoformatting.    
 4) Ctrl + F11 to run your tests.    
 
-Exercise 6: loops (for loop)
+**Exercise 6**: loops (for loop)
+Write a for statement to compute the sum 1+2^2+3^2+....+n^2
+To add some fun you can do a TDD and also try to do it by using some Eclipse short cuts
 
 Exercise 7: while loops / do-while loops
 
@@ -48,25 +50,25 @@ Exercise 9: String
 
 Exercise 10: Enum
 
-Exercise : Arrays
+Exercise 11: Arrays
 
-Exercise : For each loop
+Exercise 12: For each loop
 
-Exercise : Inheritance
+Exercise 13: Inheritance
 
-Exercise 9: Encapsulation (Abstract classes/ Accessor methods & getters)
+Exercise 14: Encapsulation (Abstract classes/ Accessor methods & getters)
 
-Exercise 10: Static variables
+Exercise 15: Static variables
 
-Exercise 11: Polymorphism/Interface  
+Exercise 16: Polymorphism/Interface  
 
-Exercise 12: Exceptions
+Exercise 17: Exceptions
 
-Exercise : File handling
+Exercise 18: File handling
 
-Exercise : collections (Array list)
-Exercise : collections (Linked list)
-Exercise : collections (Maps)
+Exercise 19: collections (Array list)
+Exercise 20: collections (Linked list)
+Exercise 21: collections (Maps)
 
 
 
