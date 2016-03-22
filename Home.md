@@ -50,6 +50,8 @@ Exercise 10: Enum
 
 Exercise : Arrays
 
+Exercise : For each loop
+
 Exercise : Inheritance
 
 Exercise 9: Encapsulation (Abstract classes/ Accessor methods & getters)
