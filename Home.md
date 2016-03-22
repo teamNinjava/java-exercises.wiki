@@ -39,7 +39,7 @@ To add some fun you can do a TDD and also try to do it by using some Eclipse sho
 4) Ctrl + F11 to run your tests.    
 
 **Exercise 6**: loops (for loop)
-Write a for statement to compute the sum 1+2^2+3^2+....+n^2 
+Write a for statement to compute the sum 1+2^2+3^2+....+n^2      
 To add some fun you can do a TDD and also try to do it by using some Eclipse shortcuts
 
 Exercise 7: while loops / do-while loops
