@@ -42,7 +42,7 @@ To add some fun you can do a TDD and also try to do it by using some Eclipse sho
 Write a for statement to compute the sum 1+2^2+3^2+....+n^2      
 To add some fun you can do a TDD and also try to do it by using some Eclipse shortcuts
 
-**Exercise 7: **while loops / do-while loops
+**Exercise 7**: while loops / do-while loops
 Imagine a program that reads a population of a city from a user.
 Write a while loop after these statements that ensures that a population is positive.
 If the user enters a population that is either negative or zero, ask the user to enter a non-negative value.
