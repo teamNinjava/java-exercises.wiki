@@ -50,7 +50,9 @@ If the user enters a population that is either negative or zero, ask the user to
 **Exercise 8**: Class/object/defining (void and return type) methods:
 Create another Animal class. Attributes and behaviours are totally up to you. Have fun!
 
-Exercise : Information hiding (modifiers- private and public)-setter and getters - Equal methods-/ the keyword this
+Exercise :Constructors/(modifiers- private and public)-setter and getters - the keyword this
+
+Exercise : Equal methods
 
 Exercise 9: String
 
