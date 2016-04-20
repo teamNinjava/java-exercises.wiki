@@ -52,7 +52,8 @@ Create another Animal class. Attributes and behaviours are totally up to you. Ha
 
 **Exercise 9**:Constructors/(modifiers- private and public)-setter and getters - the keyword this: 
 Consider a class called Time that represents a time of day. It has attributes for the hour and minute. 
-The hour value ranges from 0 to 23, where the range 0 to 11 represents a time before noon. the minute value ranges from 0 to 59.
+The hour value ranges from 0 to 23, where the range 0 to 11 represents a time before noon. the minute value ranges from 0 to 59. 
+
 A. write a default constructor initializing time to 0 hours, 0 minutes
 B. write a private method isValid(hour,minute) that returns true if the given hour & minute values are in appropriate range
 C. write method setTime(hour,minute) setting time if given values are valid
