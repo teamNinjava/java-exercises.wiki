@@ -71,7 +71,7 @@ Exercise 12: For each loop
 
 Exercise 13: Inheritance
 
-Exercise 14: Encapsulation (Abstract classes/ Accessor methods & getters)
+Exercise 14: Encapsulation (Abstract classes/interfaces)
 
 Exercise 15: Static variables
 
