@@ -47,7 +47,7 @@ Imagine a program that reads a population of a city from a user.
 Write a while loop after these statements that ensures that a population is positive.
 If the user enters a population that is either negative or zero, ask the user to enter a non-negative value.
 
-**Exercise 8**: Class/object/defining (void and return type) methods
+**Exercise 8**: Class/object/defining (void and return type) methods:
 Create another Animal class. Attributes and behaviours are totally up to you. Have fun!
 
 Exercise : Information hiding (modifiers- private and public)-setter and getters - Equal methods-/ the keyword this
