@@ -59,9 +59,9 @@ The hour value ranges from 0 to 23, where the range 0 to 11 represents a time be
 * write another method setTime(hour,minute,isAM) setting time if given values are valid. The given hour should be in range 1 to 12. isAm is true if the time is an a.m., otherwise false  
 
 
-Exercise : Equal methods
+Exercise 10: String and Equal methods - 
 
-Exercise 9: String
+Exercise 15: Static variables - over loading - wrapper classes
 
 Exercise 10: Enum
 
@@ -73,7 +73,7 @@ Exercise 13: Inheritance
 
 Exercise 14: Encapsulation (Abstract classes/interfaces)
 
-Exercise 15: Static variables
+
 
 Exercise 16: Polymorphism/Interface  
 
